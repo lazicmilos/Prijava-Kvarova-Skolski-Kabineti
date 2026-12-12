@@ -11,7 +11,7 @@
           <mxGeometry height="110" width="280" x="145" y="250" as="geometry" />
         </mxCell>
         <mxCell id="E91qa87mLM2J7yq6RAWj-3" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="&lt;strong&gt;Domen&lt;/strong&gt;:&lt;div&gt;&amp;nbsp; &lt;em&gt;Korisnik, Ucenik, Nastavnik, Tehnicar, Kabinet, Racunar, Prijava, Komentar, StatusPrijave&lt;/em&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="280" x="420" y="460" as="geometry" />
+          <mxGeometry height="110" width="280" x="425" y="450" as="geometry" />
         </mxCell>
         <mxCell id="E91qa87mLM2J7yq6RAWj-5" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="&lt;strong&gt;PristupPodacima&lt;/strong&gt;:&lt;div&gt;&amp;nbsp; &lt;em&gt;Čuvanje i čitanje podataka iz baze&lt;/em&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="280" x="20" y="450" as="geometry" />
