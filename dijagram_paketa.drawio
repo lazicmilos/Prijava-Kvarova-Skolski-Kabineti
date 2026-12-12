@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="5wqGTAtIc1-usrBK3MnD">
+    <mxGraphModel dx="772" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E91qa87mLM2J7yq6RAWj-1" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="Prezentacija&lt;div&gt;&lt;i&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Prikaz ekrana i unos podatak&lt;/span&gt;a&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="145" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-2" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="&lt;strong&gt;Servisi&lt;/strong&gt;:&lt;div&gt;&amp;nbsp; &lt;em&gt;Poslovna pravila PP-01 do PP-07, ovlašćenja, promene statusa, prijava na nalog&lt;/em&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="145" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-3" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="&lt;strong&gt;Domen&lt;/strong&gt;:&lt;div&gt;&amp;nbsp; &lt;em&gt;Korisnik, Ucenik, Nastavnik, Tehnicar, Kabinet, Racunar, Prijava, Komentar, StatusPrijave&lt;/em&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="420" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-5" parent="1" style="shape=folder;fontStyle=1;tabWidth=80;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;whiteSpace=wrap;" value="&lt;strong&gt;PristupPodacima&lt;/strong&gt;:&lt;div&gt;&amp;nbsp; &lt;em&gt;Čuvanje i čitanje podataka iz baze&lt;/em&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="20" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-6" edge="1" parent="1" source="E91qa87mLM2J7yq6RAWj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;endSize=12;strokeWidth=1;" target="E91qa87mLM2J7yq6RAWj-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="230" />
+              <mxPoint x="190" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-10" connectable="0" parent="E91qa87mLM2J7yq6RAWj-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1714" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-7" edge="1" parent="1" source="E91qa87mLM2J7yq6RAWj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;endSize=12;strokeWidth=1;entryX=0;entryY=0;entryDx=40;entryDy=0;entryPerimeter=0;" target="E91qa87mLM2J7yq6RAWj-5">
+          <mxGeometry relative="1" x="-0.3143" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-12" connectable="0" parent="E91qa87mLM2J7yq6RAWj-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.6089" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-8" edge="1" parent="1" source="E91qa87mLM2J7yq6RAWj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;endSize=12;strokeWidth=1;" target="E91qa87mLM2J7yq6RAWj-3">
+          <mxGeometry relative="1" x="0.3673" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="410" />
+              <mxPoint x="460" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-13" connectable="0" parent="E91qa87mLM2J7yq6RAWj-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.7818" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-9" edge="1" parent="1" source="E91qa87mLM2J7yq6RAWj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;endSize=12;strokeWidth=1;" target="E91qa87mLM2J7yq6RAWj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E91qa87mLM2J7yq6RAWj-14" connectable="0" parent="E91qa87mLM2J7yq6RAWj-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4065" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
