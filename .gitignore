@@ -1,0 +1,13 @@
+# Privremeni fajlovi Word-a i LibreOffice-a
+~$*
+.~lock.*#
+*.tmp
+
+# Rezervne kopije draw.io
+*.bkp
+.$*
+
+# Sistemski fajlovi
+.DS_Store
+Thumbs.db
+desktop.ini

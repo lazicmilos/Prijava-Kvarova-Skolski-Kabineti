@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="BzMgr-SfCz79pVMunmuz">
+    <mxGraphModel dx="774" dy="1865" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VttQI6mqj5QYokQofO3_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;" value="Sistem za prijavu kvarova&amp;nbsp;" vertex="1">
+          <mxGeometry height="360" width="520" x="290" y="-90" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-7" edge="1" parent="1" source="VttQI6mqj5QYokQofO3_-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="Lv4cWl2qrntFjgzbusM2-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-10" edge="1" parent="1" source="VttQI6mqj5QYokQofO3_-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="Lv4cWl2qrntFjgzbusM2-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-11" edge="1" parent="1" source="VttQI6mqj5QYokQofO3_-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="Lv4cWl2qrntFjgzbusM2-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VttQI6mqj5QYokQofO3_-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="It Tehničar" vertex="1">
+          <mxGeometry height="60" width="30" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Preuzmi prijavu" vertex="1">
+          <mxGeometry height="80" width="120" x="340" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Oznaci prijavu kao rešenu" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Lv4cWl2qrntFjgzbusM2-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Upiši komentar o neotklonjenom kvaru" vertex="1">
+          <mxGeometry height="80" width="120" x="320" y="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
