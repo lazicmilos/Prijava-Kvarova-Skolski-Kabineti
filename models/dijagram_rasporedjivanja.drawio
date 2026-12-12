@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="O2Vjamn4dAFVzeA7MYuu">
+    <mxGraphModel dx="2354" dy="1399" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-4" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;Školski server" vertex="1">
+          <mxGeometry height="363" width="759" x="315" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-10" edge="1" parent="1" source="LTTSUAtzqwARKn7IEbJF-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=-5;exitDy=0;exitPerimeter=0;strokeColor=#000000;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;entryX=1;entryY=0.5;entryDx=0;entryDy=5;entryPerimeter=0;startArrow=none;startFill=0;" target="LTTSUAtzqwARKn7IEbJF-4">
+          <mxGeometry relative="1" x="0.1923" as="geometry">
+            <mxPoint x="212.00000000000045" y="562.4999999999998" as="sourcePoint" />
+            <mxPoint x="625" y="379.4999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-11" connectable="0" parent="LTTSUAtzqwARKn7IEbJF-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" value="HTTPS" vertex="1">
+          <mxGeometry relative="1" x="0.1066" y="1" as="geometry">
+            <mxPoint x="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-6" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;Računar u kabinetu" vertex="1">
+          <mxGeometry height="225" width="478" x="-299" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-8" edge="1" parent="1" source="LTTSUAtzqwARKn7IEbJF-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.25;fontSize=15;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="LTTSUAtzqwARKn7IEbJF-4" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-7" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;Telefon" vertex="1">
+          <mxGeometry height="241" width="499" x="-275" y="-181" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-14" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;execution enviroment&amp;gt;&amp;gt; Veb pregledač" vertex="1">
+          <mxGeometry height="53" width="460" x="-260" y="-116" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-15" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;execution enviroment&amp;gt;&amp;gt; Veb pregledač" vertex="1">
+          <mxGeometry height="57" width="416.5" x="-268.75" y="504" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-17" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;execution enviroment&amp;gt;&amp;gt; IIS (veb server)" vertex="1">
+          <mxGeometry height="53" width="526" x="445" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-18" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;execution enviroment&amp;gt;&amp;gt; SQL Server (Baza podataka)" vertex="1">
+          <mxGeometry height="57" width="526" x="445" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-19" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; PrijavaKvarova.mdf" vertex="1">
+          <mxGeometry height="57" width="526" x="445" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-20" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; PrijavaKvarova.dll" vertex="1">
+          <mxGeometry height="53" width="526" x="445" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-24" edge="1" parent="1" source="LTTSUAtzqwARKn7IEbJF-17" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#000000;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;exitX=0.5;exitY=1;exitDx=5;exitDy=0;exitPerimeter=0;" target="LTTSUAtzqwARKn7IEbJF-18" value="">
+          <mxGeometry relative="1" width="120" x="0.0076" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="177" />
+              <mxPoint x="377" y="299" />
+            </Array>
+            <mxPoint x="414" y="177.5" as="sourcePoint" />
+            <mxPoint x="414" y="298.4188481675392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-25" connectable="0" parent="LTTSUAtzqwARKn7IEbJF-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=19;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;TCP 1433&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0001" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-26" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; PrijavaKvarova.mdf" vertex="1">
+          <mxGeometry height="57" width="416.5" x="-268.75" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="LTTSUAtzqwARKn7IEbJF-27" parent="1" style="verticalAlign=top;align=center;spacingTop=8;spacingLeft=2;spacingRight=12;shape=cube;size=10;direction=south;fontStyle=0;html=1;whiteSpace=wrap;strokeColor=#000000;strokeWidth=1;fontSize=20;fontColor=#1B1F24;fillColor=#FFFFFF;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt; PrijavaKvarova.mdf" vertex="1">
+          <mxGeometry height="57" width="460" x="-260" y="-63" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

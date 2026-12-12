@@ -6,6 +6,9 @@ Format prati [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [0.2] - 2026-12-12
 
 ### Dodato
+- Objektni dijagram, dijagram raspoređivanja i dijagram stanja (izvorni draw.io fajlovi i PNG)
+- Scenario SC-02 Popravka kvara i zatvaranje prijave
+- Nacrti uputstava: korisničko uputstvo za učenika, uputstvo za instalaciju i održavanje (Prilog E)
 - Klasni dijagram, dijagram paketa i dijagram komponenti (izvorni draw.io fajlovi i PNG)
 - Poslovna pravila PP-01 do PP-07 (poglavlje 1.5)
 - FR-18 Prijava na nalog
